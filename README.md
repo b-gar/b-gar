@@ -19,7 +19,7 @@
 <h2 align="center">Checkout my new workout creator app:</h2>
 <p align="center">
   <a href="https://swolify.com">
-    <img src="https://github.com/b-gar/b-gar/blob/master/swolify.png" height="200" width="200">
+    <img src="https://github.com/b-gar/b-gar/blob/master/swolify-logo-500x500.png" height="200" width="200">
   </a>
 </p>
 
